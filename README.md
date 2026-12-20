@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm SydneyMiller1981 🪐
 
-<!--
-**SydneyMiller1981/SydneyMiller1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Java & Kotlin
 
-Here are some ideas to get you started:
+**Currently:** Exploring side projects; Around Padua.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Away from the keyboard:** Into open source and traveling. Will happily debate editor themes.
+
+**Curious about:** developer tooling, CLI design and side projects
+
+**Toolbox:** `HTML & CSS` · `Swift` · `Python, Go & Rust` · `C` · `Go & PostgreSQL` · `Haskell`
+
+Cheers!
